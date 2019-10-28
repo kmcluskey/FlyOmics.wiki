@@ -27,6 +27,11 @@
    * > cd into data directory on Server (under django_projects)
    * > mput files (e.g. tissues_life_stages_combine_whole.csv)
 
+2. Troubleshooting django/ngnix/gunicorn
+   * > journalctl -u gunicorn --since today -f
+
+
+
    
 
 
