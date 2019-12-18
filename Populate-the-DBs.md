@@ -14,7 +14,7 @@
 
 1. Log on to the Server as root
    * > ssh root@178.128.34.72
-   * > cd /home/django/djano_project/
+   * > cd /home/django/djano_project
    * > git pull 
    * Follow steps above until collectstatic command
    * > npm run build
