@@ -18,8 +18,8 @@
    * > git pull 
    * Follow steps above until collectstatic command
    * > npm run build
-   * > stop systemctl gunicorn
-   * > restart systemctl gunicorn
+   * > systemctl stop gunicorn
+   * > systemctl restart gunicorn
 
 2. Transferring files to Digital Ocean 
    * > cd into directory that contains the files you want to transfer
